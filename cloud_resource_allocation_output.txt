@@ -1,0 +1,21 @@
+
+--- Resource List ---
+
+R1 Capacity:150 Cost:45
+R2 Capacity:100 Cost:30
+R3 Capacity:200 Cost:70
+
+--- User Requirements ---
+
+U1 Requirement:60
+U2 Requirement:80
+U3 Requirement:90
+
+--- Allocation Steps ---
+User U1 allocated to R2
+User U2 allocated to R1
+User U3 allocated to R3
+
+Final Minimum Cost: 145
+
+Time Complexity: O(n * m)
